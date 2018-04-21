@@ -66,5 +66,6 @@
 * Karn, Scion of Urza
 
 ## Gold - First Picks
+* Tatyova, Benthic Druid
 * Aryel, Knight of Windgrace
 * Teferi, Hero of Dominaria
