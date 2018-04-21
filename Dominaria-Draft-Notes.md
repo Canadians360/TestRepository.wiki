@@ -134,9 +134,9 @@
 
 ![](https://media.wizards.com/2018/dom/en_AaJEzwYZJK.png)
 
-5. Bloodstone Goblin
+5. Fervant Strike
 
-![](https://media.wizards.com/2018/dom/en_hgcIwrDv6a.png)
+![](https://media.wizards.com/2018/dom/en_KBLUMpuP0T.png)
 
 ## Green - First Picks
 * Multani, Yavimaya's Avatar
