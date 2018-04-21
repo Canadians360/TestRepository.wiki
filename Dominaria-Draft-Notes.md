@@ -200,12 +200,12 @@
 ![](https://media.wizards.com/2018/dom/en_B7fl3PIzQ0.png)
 
 ## Gold - First Picks
+* Teferi, Hero of Dominaria
+
+![](https://media.wizards.com/2018/dom/en_HRyhlTHGdU.png)
 * Tatyova, Benthic Druid
 
 ![](https://media.wizards.com/2018/dom/en_F57CgEUyk5.png)
 * Aryel, Knight of Windgrace
 
 ![](https://media.wizards.com/2018/dom/en_BfBx2Kr5iW.png)
-* Teferi, Hero of Dominaria
-
-![](https://media.wizards.com/2018/dom/en_HRyhlTHGdU.png)
