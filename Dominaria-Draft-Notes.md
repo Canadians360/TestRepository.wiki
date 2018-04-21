@@ -174,6 +174,10 @@
 * Karn, Scion of Urza
 
 ![](https://media.wizards.com/2018/dom/en_oaCBg0JXBn.png)
+
+* Icy Manipulator
+
+![](https://media.wizards.com/2018/dom/en_iOikbcOdZC.png)
 * Forebear's Blade
 
 ![](https://media.wizards.com/2018/dom/en_ANUqNjvMkH.png)
@@ -182,6 +186,18 @@
 1. Skittering Surveyor
 
 ![](https://media.wizards.com/2018/dom/en_px8r3s4r7v.png)
+
+2. Jousting Lance
+
+![](https://media.wizards.com/2018/dom/en_yEs1iVjb7X.png)
+
+3. Short Sword
+
+![](https://media.wizards.com/2018/dom/en_AsTQ4zk6Hv.png)
+
+4. Aesthir Glider
+
+![](https://media.wizards.com/2018/dom/en_B7fl3PIzQ0.png)
 
 ## Gold - First Picks
 * Tatyova, Benthic Druid
