@@ -130,13 +130,13 @@
 
 ![](https://media.wizards.com/2018/dom/en_L5ZBtHCf9O.png)
 
-4. Keldon Overseer
+4. Ghitu Chronicler
 
-![](https://media.wizards.com/2018/dom/en_AaJEzwYZJK.png)
+![](https://media.wizards.com/2018/dom/en_mdiQYo6z60.png)
 
-5. Fervant Strike
+5. Rampaging Cyclops
 
-![](https://media.wizards.com/2018/dom/en_KBLUMpuP0T.png)
+![](https://media.wizards.com/2018/dom/en_PfTGuHMWPi.png)
 
 ## Green - First Picks
 * Multani, Yavimaya's Avatar
