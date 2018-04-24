@@ -86,9 +86,6 @@
 * Teshar, Ancestor’s Apostle
 
 ![](https://media.wizards.com/2018/dom/en_MYAqz5IGYq.png)
-* Seal Away
-
-![](https://media.wizards.com/2018/dom/en_OjnAVXQc6n.png)
 
 ## White - Commons
 1. Gideon’s Reproach
