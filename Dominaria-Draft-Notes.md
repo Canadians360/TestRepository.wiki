@@ -1,3 +1,10 @@
+# Dominaria Draft Notes
+
+## Definitions
+**First Pick** - These are cards that I'd grade an A- to an A+, they are pretty much always picked first in whatever packs they are in. These are cards that win games, they're likely worth splashing or even changing colors for if you open them/get passed them in pack 2 etc.
+
+**Commons** - Commons take up 10/14 cards in a pack, these are the commons to really keep an eye out for and pick above the rest of the bulk and will be better than quite a good number of uncommons.
+
 ## Black - First Picks
 * Phyrexian Scriptures
 
