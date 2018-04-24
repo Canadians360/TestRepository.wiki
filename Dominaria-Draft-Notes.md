@@ -12,7 +12,7 @@
 
 ![](https://media.wizards.com/2018/dom/en_T4bEMRClyu.png)
 
-* Yawgmoth’s Vile Offering (NEEDS 4-5 Legendaries)
+* Yawgmoth’s Vile Offering _(NEEDS 4-5 Legendaries)_
 
 ![](https://media.wizards.com/2018/dom/en_F9OwcQCLL8.png)
 
