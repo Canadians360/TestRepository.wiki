@@ -154,6 +154,10 @@
 
 ![](https://media.wizards.com/2018/dom/en_SdKyYVTcAl.png)
 
+* Verdant Force _(NEEDS some ramp)_
+
+![](https://media.wizards.com/2018/dom/en_pHKh21ZZPu.png)
+
 ## Green - Commons
 1. Llanowar Elves
 
