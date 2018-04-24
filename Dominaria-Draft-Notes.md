@@ -8,12 +8,13 @@
 * Josu Vess, Lich Knight
 
 ![](https://media.wizards.com/2018/dom/en_Ff3kLVzyZg.png)
-* Cast Down
-
-![](https://media.wizards.com/2018/dom/en_OuPwkBEK27.png)
 * Rite of Belzenlok
 
 ![](https://media.wizards.com/2018/dom/en_T4bEMRClyu.png)
+
+* Yawgmoth’s Vile Offering (NEEDS 4-5 Legendaries)
+
+![](https://media.wizards.com/2018/dom/en_F9OwcQCLL8.png)
 
 ## Black - Commons
 1. Eviscerate
