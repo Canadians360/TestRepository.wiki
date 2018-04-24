@@ -41,6 +41,10 @@
 
 ![](https://media.wizards.com/2018/dom/en_5rr5fxKPqv.png)
 
+* Tempest Djinn
+
+![](https://media.wizards.com/2018/dom/en_mhVuKkXPS6.png)
+
 ## Blue - Commons
 1. Academy Journeymage
 
@@ -116,6 +120,9 @@
 * Jaya's Immolating Inferno
 
 ![](https://media.wizards.com/2018/dom/en_i7CwAMKRUu.png)
+* Haphazard Bombardment
+
+![](https://media.wizards.com/2018/dom/en_PkvG4tWgtr.png)
 
 ## Red - Commons
 1. Shivan Fire
@@ -145,9 +152,6 @@
 * Territorial Allosaurus
 
 ![](https://media.wizards.com/2018/dom/en_SdKyYVTcAl.png)
-* Steel Leaf Champion
-
-![](https://media.wizards.com/2018/dom/en_4RJZH35otK.png)
 
 ## Green - Commons
 1. Llanowar Elves
@@ -174,13 +178,19 @@
 * Karn, Scion of Urza
 
 ![](https://media.wizards.com/2018/dom/en_oaCBg0JXBn.png)
-
 * Icy Manipulator
 
 ![](https://media.wizards.com/2018/dom/en_iOikbcOdZC.png)
 * Forebear's Blade
 
 ![](https://media.wizards.com/2018/dom/en_ANUqNjvMkH.png)
+* Blackblade Reforged
+
+![](https://media.wizards.com/2018/dom/en_YOVHETlqmT.png)
+
+* Traxos, Scourge of Kroog
+
+![](https://media.wizards.com/2018/dom/en_N9CT1EliA6.png)
 
 ## Colorless - Commons
 1. Skittering Surveyor
@@ -206,6 +216,20 @@
 * Tatyova, Benthic Druid
 
 ![](https://media.wizards.com/2018/dom/en_F57CgEUyk5.png)
+
+* Grand Warlord Radha
+
+![](https://media.wizards.com/2018/dom/en_lWKRC4CGSH.png)
+
 * Aryel, Knight of Windgrace
 
 ![](https://media.wizards.com/2018/dom/en_BfBx2Kr5iW.png)
+
+* Darigaaz Reincarnated
+
+![](https://media.wizards.com/2018/dom/en_vGthAcPosJ.png)
+
+* Muldrotha, the Gravetide
+
+![](https://media.wizards.com/2018/dom/en_INYz6m6HOs.png)
+
