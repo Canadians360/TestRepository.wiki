@@ -1,16 +1,19 @@
 ## Black - First Picks
-* Cast Down
+* Phyrexian Scriptures
 
-![](https://media.wizards.com/2018/dom/en_OuPwkBEK27.png)
+![](https://media.wizards.com/2018/dom/en_J02xnuLOLU.png)
 * Demonlord Belzenlok
 
 ![](https://media.wizards.com/2018/dom/en_DHpPU68WXY.png)
 * Josu Vess, Lich Knight
 
 ![](https://media.wizards.com/2018/dom/en_Ff3kLVzyZg.png)
-* Phyrexian Scriptures
+* Cast Down
 
-![](https://media.wizards.com/2018/dom/en_J02xnuLOLU.png)
+![](https://media.wizards.com/2018/dom/en_OuPwkBEK27.png)
+* Rite of Belzenlok
+
+![](https://media.wizards.com/2018/dom/en_T4bEMRClyu.png)
 
 ## Black - Commons
 1. Eviscerate
