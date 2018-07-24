@@ -57,7 +57,7 @@ Create Ranks and Channels for DND
 **Not Started**
 
 ## Step 4
-Post Discord Update asking players to request their needed ranks and to fill out when they are available (within their DM's time constraints
+Post Discord Update asking players to request their needed ranks and to fill out when they are available (within their DM's time constraints)
 
 **In Progress**
 
