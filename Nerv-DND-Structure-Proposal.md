@@ -30,7 +30,7 @@ Side channel for private/secret discussions between DM's and a player
   - Access to read and write to...
     * `#dnd_disc`
   - Access to read `#dnd_updates` and `#dnd_info`
-  - The ability to join all DND voice channels except `D&D Side Channel
+  - The ability to join all DND voice channels except `D&D Side Channel`
 * DM 
   - Access to read and write to all D&D Channels
   - The ability to join and to pull people into all D&D voice channels
