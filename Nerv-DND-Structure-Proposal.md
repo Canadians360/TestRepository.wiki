@@ -75,3 +75,13 @@ Let DM's survey/chat with their players about what campaign options are availabl
 Finally get to roll playing
 
 **Not Started** :cry:
+
+---
+
+# List of Surveys
+
+## Nerv D&D Player Time Survey: [https://goo.gl/forms/PP24LyBWAgLpDHAQ2](https://goo.gl/forms/PP24LyBWAgLpDHAQ2)
+
+## Nerv D&D Campaign Player Survey: [https://goo.gl/forms/DIJzzC6w7qs1p7Fs2](https://goo.gl/forms/DIJzzC6w7qs1p7Fs2)
+
+## Nerv D&D Character Submission Form: [https://goo.gl/forms/NrLBzbUol2dJfWT52](https://goo.gl/forms/NrLBzbUol2dJfWT52)
