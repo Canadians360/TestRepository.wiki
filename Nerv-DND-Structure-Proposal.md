@@ -54,17 +54,17 @@ Survey acting DM's for availability.
 ## Step 3
 Create Ranks and Channels for DND
 
-**Not Started**
+**Complete**
 
 ## Step 4
 Post Discord Update asking players to request their needed ranks and to fill out when they are available (within their DM's time constraints)
 
-**In Progress**
+**Complete**
 
 ## Step 5
 Resolve any time/scheduling conflicts and have DM's set up a plan for Roll20 campaigns and how often they meet.
 
-**Not Started**
+**In Progress**
 
 ## Step 6
 Let DM's survey/chat with their players about what campaign options are available to finalize setting and setup a session zero for character creation.
